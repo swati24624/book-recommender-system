@@ -98,13 +98,7 @@ http://127.0.0.1:5000
    - Title
    - Author
 
-## 📸 Screenshots
 
-### Home Page
-(Add screenshot here)
-
-### Recommendation Page
-(Add screenshot here)
 
 ## 📊 Dataset
 
